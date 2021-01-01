@@ -1,0 +1,1 @@
+The Input Containers package is an abstraction layer between player input and character movements. Its purpose is to detach character movements from any actual input-getting code, allowing for players and computer-controlled characters to share the exact same movement code.
