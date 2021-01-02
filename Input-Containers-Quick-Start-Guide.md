@@ -41,7 +41,7 @@ namespace Example.PlayerInput {
 Yes, these are all basically the same--in fact, this is what all your input field components are going to look like. You can add fields and methods if you'd like; it's best to just treat these like numbers to be read from and written to, so you probably shouldn't (unless you've got something really funky going on--and I'd love to see it if you are, it sounds really fascinating~), but it won't hurt anything (code-wise) if you do.
 
 ## Create a component to write your fields
-Again, because every game is different, no component exists in this package to write your fields for you. You'll have to do that yourself.
+This package comes with a simple (primitive, really) component which can write a single input into a single button, `PlayerButtonInput`. As useful as this component can be, though, it'd be extremely impractical to use this one single component for *all* the myriad inputs, player and AI, you need to get each frame (even if you do use it for some of them--no shame in that, and actually it's built for prototyping~). In other words, you're going to have to write your input-generator component yourself.
 
 To create a field-writing component, create a component implementing `IGenerateInputSignals`. `IGenerateInputSignals` requires two `void` methods, `GenerateInputSignal()` and `ClearInputSignal()`. These are hopefully fairly self explanatory: in `GenerateInputSignal()`, you set the input fields, and in `ClearInputSignal()`, you unset them, or set them to what is essentially neutral. If it helps, visualize input fields as individual wires, with current that can be as high or low as you need it.
 
